@@ -1,0 +1,19 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "description": "Sistema de gerenciamento de tickets interno",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/stelvioRibeiro/Ticket.git"
+  },
+  "author": "Stelvio Ribeiro & Pavlov Claymor",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/stelvioRibeiro/Ticket/issues"
+  },
+  "homepage": "https://github.com/stelvioRibeiro/Ticket#readme"
+}
